@@ -1,0 +1,45 @@
+[package]
+name = "roca-dub"
+version = "4.0.0"
+edition = "2021"
+description = "Doblador de subtítulos de videojuegos en tiempo real para Windows (Rust + OCR nativo + TTS 0ms)"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+global-hotkey = "0.7"
+tray-icon = "0.20"
+arboard = "3.4"
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+urlencoding = "2.1"
+
+[dependencies.windows]
+version = "0.61"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_Com",
+    "Win32_System_Threading",
+    "Win32_Security",
+    "Win32_Media_Speech",
+    "Win32_System_Diagnostics_Debug",
+    "Media_Ocr",
+    "Graphics_Imaging",
+    "Storage_Streams",
+    "Foundation",
+    "Foundation_Collections",
+    "Globalization",
+]
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
