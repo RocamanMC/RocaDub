@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RocamanMC/RocaDub/releases/latest/download/roca-dub.exe">
-    <img src="https://img.shields.io/badge/Descargar_roca--dub.exe-v4.0.0-10D694?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar roca-dub.exe" />
+  <a href="https://github.com/RocamanMC/RocaDub/releases/latest/download/RocaDub.exe">
+    <img src="https://img.shields.io/badge/Descargar_roca--dub.exe-v4.0.0-10D694?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar RocaDub.exe" />
   </a>
   <a href="https://github.com/RocamanMC/RocaDub/releases/latest">
     <img src="https://img.shields.io/badge/GitHub-Releases-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Ver Releases" />
@@ -31,7 +31,7 @@
 
 ## ⬇️ Descarga directa
 
-1. Descarga **[`roca-dub.exe`](https://github.com/RocamanMC/RocaDub/releases/latest/download/roca-dub.exe)** desde la sección de [Releases](https://github.com/RocamanMC/RocaDub/releases/latest).
+1. Descarga **[`RocaDub.exe`](https://github.com/RocamanMC/RocaDub/releases/latest/download/RocaDub.exe)** desde la sección de [Releases](https://github.com/RocamanMC/RocaDub/releases/latest).
 2. Ejecútalo directamente: **no necesita instalador, Python ni librerías externas**.
 3. Pulsa **Calibrar** (`Ctrl + Alt + C`), selecciona la zona de subtítulos en pantalla y pulsa **Activar** (`Ctrl + Alt + G`).
 
@@ -78,4 +78,4 @@ Requisitos: Rust (`cargo`) en Windows.
 cargo build --release
 ```
 
-El ejecutable portable se genera en `target/release/roca-dub.exe`.
+El ejecutable portable se genera en `target/release/RocaDub.exe`.

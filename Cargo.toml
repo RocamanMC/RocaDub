@@ -4,6 +4,10 @@ version = "4.0.0"
 edition = "2021"
 description = "Doblador de subtítulos de videojuegos en tiempo real para Windows (Rust + OCR nativo + TTS 0ms)"
 
+[[bin]]
+name = "RocaDub"
+path = "src/main.rs"
+
 [dependencies]
 eframe = "0.31"
 egui = "0.31"
